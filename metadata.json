@@ -1,0 +1,8 @@
+{
+  "name": "IdeateX",
+  "description": "A global platform connecting visionaries with top-tier institutions and companies to bring world-changing ideas to life.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
